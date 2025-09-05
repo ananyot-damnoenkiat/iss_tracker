@@ -19,9 +19,9 @@ def fetch_and_append_iss_location():
             # --- TRANSFORM ---
             # Get data and convert structure
             record = {
-                'timestamp' = pd.to_datetime(data['timestamp'], unit='s'),
-                'latitude' = float(data['iss_position']['latitude']),
-                'longitude' = float(data['iss_position']['longitude'])
+                'timestamp': pd.to_datetime(data['timestamp'], unit='s'),
+                'latitude': float(data['iss_position']['latitude']),
+                'longitude': float(data['iss_position']['longitude'])
             }
             df_new = pd.DataFrame([record])
 
